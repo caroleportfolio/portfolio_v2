@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Carole Schmutz</title>
+    <meta
+      name="description"
+      content="Portfolio von Carole Schmutz – Mediamatikerin EFZ mit Fokus auf Print, Branding, Typografie und Fotografie."
+    />
+    <link rel="icon" href="content/logo/logo-carole.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+
+    <!-- HAUPTNAVIGATION – Logo, Links und mobiles Menü -->
+    <nav aria-label="Hauptnavigation">
+      <a
+        class="site-brand"
+        href="index.html"
+        aria-label="Carole Schmutz – Startseite"
+      >
+        <img
+          class="site-logo"
+          src="content/logo/logo_carole.svg"
+          alt="Carole Schmutz"
+        />
+      </a>
+      <div class="navigation-links" id="nav-links">
+        <a href="#work">Arbeiten</a>
+        <a href="#about">Über mich</a>
+        <a href="#path">Mein Weg</a>
+        <a href="#photo">Fotografie</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+      <button
+        id="menu-toggle"
+        aria-label="Menü öffnen"
+        aria-controls="nav-links"
+        aria-expanded="false"
+      >
+        Menü <span aria-hidden="true">+</span>
+      </button>
+    </nav>
+
+    <main id="main">
+
+      <!-- HERO -->
+      <header class="hero" id="top">
+        <div class="hero-meta type-mono">
+          <span>Mediamatikerin EFZ / CH</span>
+          <span>Portfolio — 2026</span>
+        </div>
+        <h1><span>PORTFOLIO</span><br /><i>Carole Schmutz</i></h1>
+        <div class="hero-detail">
+          <div class="hero-copy">
+            <p>
+              Visuelle Ideen, Printprodukte, Markenwelten & Content. In meinem Portfolio finden Sie ausgewählte Arbeiten aus Ausbildung, Praxis & eigenen Projekten.
+            </p>
+            <a class="line-link" href="#work">Meine Arbeiten entdecken ↘</a>
+          </div>
+          <div class="hero-artwork">
+            <img
+              class="hero-chrome"
+              src="content/chrome_elements/Chrome_Blume.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+      </header>
+
+      <!-- PROJEKTE -->
+      <section id="work">
+        <div class="projects-heading">
+          <div>
+            <h2 class="type-display">
+              Ausgewählte <span class="type-serif text-accent">Arbeiten.</span>
+            </h2>
+          </div>
+          <div
+            class="view-switcher type-mono"
+            role="group"
+            aria-label="Projektansicht wählen"
+          >
+            <button class="is-selected" data-view="grid" aria-pressed="true">
+              Raster
+            </button>
+            <button data-view="list" aria-pressed="false">Liste</button>
+          </div>
+        </div>
+        <div class="view-grid" id="project-overview">
+          <a class="project-card" href="packagezeitung.html">
+            <div class="project-card-image">
+              <img
+                src="content/projects/packagezeitung/Vorderseite_Stapel.jpg"
+                alt="Gestapelte gedruckte Packagezeitungen des Hotel Krone Thun"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <div class="project-card-caption">
+              <div>
+                <div class="project-card-meta type-mono">
+                  <span>Editorial · Print</span>
+                  <span>2025</span>
+                </div>
+                <h3 class="project-card-title">Packagezeitung</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="project-card" href="snacksound.html">
+            <div class="project-card-image">
+              <img
+                src="content/projects/snacksound/Plakatständer.jpg"
+                alt="Snack & Sound Veranstaltungsplakat in einem Plakatständer"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <div class="project-card-caption">
+              <div>
+                <div class="project-card-meta type-mono">
+                  <span>Kampagne · Print · Social Media</span>
+                  <span>2025</span>
+                </div>
+                <h3 class="project-card-title">Snack &amp; Sound</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="project-card" href="candleliight.html">
+            <div class="project-card-image">
+              <img
+                src="content/projects/candleliight/Candleliight_Visitenkarte.jpg"
+                alt="Candleliight Wortmarke auf hellem Hintergrund"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <div class="project-card-caption">
+              <div>
+                <div class="project-card-meta type-mono">
+                  <span>Brand Identity · Packaging</span>
+                  <span>2026</span>
+                </div>
+                <h3 class="project-card-title">Candleliight</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="project-card" href="bierwanderung.html">
+            <div class="project-card-image">
+              <img
+                src="content/projects/bierwanderung/Martinsmärit_Vorderseite.jpg"
+                alt="Gestaltung eines Bierwanderungs-Flyer als Mockup"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-card-caption">
+              <div>
+                <div class="project-card-meta type-mono">
+                  <span>Logo · Branding · Print</span>
+                  <span>2026</span>
+                </div>
+                <h3 class="project-card-title">Bierwanderung</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="project-card" href="shcgreli.html">
+            <div class="project-card-image">
+              <img
+                src="content/projects/shc-greli/SHCGreli_HandyMockup.jpg"
+                alt="SHC GreLi Resultatvorlage auf einem Smartphone"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-card-caption">
+              <div>
+                <div class="project-card-meta type-mono">
+                  <span>Social Media · Templates</span>
+                  <span>2026</span>
+                </div>
+                <h3 class="project-card-title">SHC GreLi</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="project-card" href="eigenefont.html">
+            <div class="project-card-image">
+              <img
+                src="content/projects/font/HappyBirthday.jpg"
+                alt="Geburtstagskarte als Anwendungsbeispiel der eigenen Handschrift"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="project-card-caption">
+              <div>
+                <div class="project-card-meta type-mono">
+                  <span>Typografie · Experiment</span>
+                </div>
+                <h3 class="project-card-title">Eigene Schrift</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ÜBER MICH -->
+      <section id="about" class="section">
+        <div class="about-layout">
+          <div class="about-portrait">
+            <img
+              src="content/portrait/DSC_3033.jpg"
+              alt="Carole Schmutz"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="about-copy">
+            <p class="type-mono">Über mich</p>
+            <h2 class="type-display">
+              Hey, ich bin <span class="type-serif text-accent">Carole.</span>
+            </h2>
+            <p class="about-intro">
+              Mediamatikerin mit grosser Leidenschaft für Print, Branding, Typografie und Fotografie.
+            </p>
+            <p>
+              Ich mag Projekte, die mit einer leeren Seite beginnen und Schritt für Schritt Gestalt annehmen. 
+              Während meiner Ausbildung habe ich gelernt, Gestaltung nicht isoliert zu betrachten: Inhalt, Zielgruppe, 
+              Format und Umsetzung gehören für mich genauso dazu wie Farbe, Bild und Typografie.
+            </p>
+            <p>
+              Am liebsten arbeite ich an Aufgaben, bei denen ich Ideen entwickeln, verschiedene 
+              Richtungen ausprobieren und am Ende sehen kann, was daraus geworden ist – ob Zeitung, 
+              Eventauftritt, Social-Media-System oder Marke.
+            </p>
+            <p>
+              Ich bin neugierig, probiere gerne Neues aus und kann mich ziemlich lange an kleinen 
+              Details festbeissen. Gleichzeitig mag ich Abwechslung und möchte mich gestalterisch weiterentwickeln.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS & TOOLS -->
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <div>
+            <h2 class="type-display">
+              Skills <span class="type-serif text-accent">&amp; Tools.</span>
+            </h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div>
+            <h3>Gestaltung</h3>
+            <p>Editorial Design, Branding, Typografie, Print</p>
+            <div class="skill-pills">
+              <span>Adobe InDesign</span>
+              <span>Adobe Illustrator</span>
+              <span>Adobe Photoshop</span>
+              <span>Editorial Design</span>
+              <span>Branding</span>
+              <span>Typografie</span>
+            </div>
+          </div>
+          <div>
+            <h3>Content</h3>
+            <p>Fotografie, Social Media, Eventkommunikation</p>
+            <div class="skill-pills">
+              <span>Canva</span>
+              <span>Adobe Premiere Pro</span>
+              <span>Adobe After Effects</span>
+              <span>Fotografie</span>
+              <span>Content Creation</span>
+            </div>
+          </div>
+          <div>
+            <h3>Digital</h3>
+            <p>Webdesign-Grundlagen und Umsetzung</p>
+            <div class="skill-pills">
+              <span>HTML & CSS</span>
+              <span>VS Code</span>
+              <span>Webdesign Basics</span>
+              <span>Wordpress</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MEIN WEG -->
+      <section id="path" class="section">
+        <div class="section-heading">
+          <div>
+            <h2 class="type-display">
+              Mein <span class="type-serif text-accent">Weg.</span>
+            </h2>
+          </div>
+        </div>
+        <div class="career-timeline">
+          <article class="career-entry">
+            <span class="type-mono">Heute</span>
+            <h3>Nächstes Kapitel gesucht</h3>
+            <p>
+              Ich suche eine kreative Stelle, bei der ich meine gestalterischen Stärken einsetzen, dazulernen und eigene Ideen einbringen kann.
+            </p>
+          </article>
+          <article class="career-entry">
+            <span class="type-mono">2025 – Nov. 2026</span>
+            <h3>Üsi Buttig & eigene Projekte</h3>
+            <p>
+              Gelegentlich unterstütze ich die Boutique bei Content und Gestaltung. 
+              Daneben setze ich immer wieder kleinere eigene Aufträge um, zum Beispiel Logos oder Social-Media-Templates.
+            </p>
+          </article>
+          <article class="career-entry">
+            <span class="type-mono">2025 – 2026</span>
+            <h3>Berufsmaturität</h3>
+            <p>
+              Nach der Lehre folgte die Berufsmaturität und gleichzeitig mehr Raum für eigene Projekte, Portfolioarbeit und kleinere selbstständige Gestaltungsaufträge.
+            </p>
+          </article>
+          <article class="career-entry">
+            <span class="type-mono">2023 – 2025</span>
+            <h3>Praktikum Mediamatikerin Hotel Krone Thun</h3>
+            <p>
+              Zwei Jahre Praxis mit Print, Social Media, Fotografie, Eventkommunikation und vielen Projekten, die heute einen grossen Teil meines Portfolios bilden.
+            </p>
+          </article>
+          <article class="career-entry">
+            <span class="type-mono">2021 – 2023</span>
+            <h3>Grundausbildung Mediamatikerin BICT AG</h3>
+            <p>
+              Zwei Jahre Grundlagen in Gestaltung, Fotografie, Video, Kommunikation und digitalen Themen. Hier entstand die Basis für die spätere Praxis.
+            </p>
+          </article>
+          <article class="career-entry">
+            <span class="type-mono">2018 – 2021</span>
+            <h3>Sekundarschule OS Gurmels</h3>
+          </article>
+        </div>
+      </section>
+
+      <!-- FOTOGRAFIE -->
+      <section id="photo" class="section photography-section">
+        <div class="section-heading">
+          <div>
+            <h2 class="type-display">
+              Durch meine <span class="type-serif text-accent">Linse.</span>
+            </h2>
+          </div>
+          <span class="type-mono">Fotografie / Bildbearbeitung</span>
+        </div>
+        <div class="photography-grid">
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Kuh am Oeschinensee"
+            aria-label="Kuh am Oeschinensee vergrössern"
+          >
+            <img
+              src="content/gallery/nature/oeschinensee/Galerie_Oeschinensee_Kuh.jpg"
+              width="2200"
+              height="1650"
+              alt="Kuh am Oeschinensee"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Strassenszene in Stockholm"
+            aria-label="Strassenszene in Stockholm vergrössern"
+          >
+            <img
+              src="content/gallery/travel/stockholm/Galerie_Stockholm_Ampel_2.jpg"
+              width="1350"
+              height="1800"
+              alt="Strassenszene in Stockholm"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Porträt von Amelie"
+            aria-label="Porträt von Amelie vergrössern"
+          >
+            <img
+              src="content/gallery/portraits/Galerie_Portrait_Amelie.jpg"
+              width="1350"
+              height="1800"
+              alt="Porträt von Amelie"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Architektur in Budapest"
+            aria-label="Architektur in Budapest vergrössern"
+          >
+            <img
+              src="content/gallery/travel/budapest/Galerie_Budapest_Gebaeude_3.jpg"
+              width="1350"
+              height="1800"
+              alt="Architektur in Budapest"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Eiffelturm in Paris"
+            aria-label="Eiffelturm in Paris vergrössern"
+          >
+            <img
+              src="content/gallery/travel/france/Galerie_Paris_Eiffelturm.jpg"
+              width="2200"
+              height="1650"
+              alt="Eiffelturm in Paris"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Biene in der Natur"
+            aria-label="Biene in der Natur vergrössern"
+          >
+            <img
+              src="content/gallery/nature/Galerie_Natur_Biene.jpg"
+              width="1350"
+              height="1800"
+              alt="Biene in der Natur"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Café in Stockholm"
+            aria-label="Café in Stockholm vergrössern"
+          >
+            <img
+              src="content/gallery/travel/stockholm/Galerie_Stockholm_Cafe.jpg"
+              width="1350"
+              height="1800"
+              alt="Café in Stockholm"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Konzertfotografie"
+            aria-label="Konzertfotografie vergrössern"
+          >
+            <img
+              src="content/gallery/concerts/Galerie_Konzert_NBHD_SW.jpg"
+              width="1350"
+              height="1800"
+              alt="Konzertfotografie"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Sonnenuntergang auf Ameland"
+            aria-label="Sonnenuntergang auf Ameland vergrössern"
+          >
+            <img
+              src="content/gallery/travel/ameland/Ameland_Sonnenuntergang4.jpg"
+              width="1500"
+              height="1200"
+              alt="Sonnenuntergang auf Ameland"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Riesenrad in Thun"
+            aria-label="Riesenrad in Thun vergrössern"
+          >
+            <img
+              src="content/gallery/thun/Galerie_Thun_Riesenrad.jpg"
+              width="1350"
+              height="1800"
+              alt="Riesenrad in Thun"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile photography-tile-square"
+            data-group="photos"
+            data-caption="Windmühle auf Ameland"
+            aria-label="Windmühle auf Ameland vergrössern"
+          >
+            <img
+              src="content/gallery/travel/ameland/Ameland_Windmuehle.jpg"
+              width="1500"
+              height="1200"
+              alt="Windmühle auf Ameland"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="U-Bahn in Budapest"
+            aria-label="U-Bahn in Budapest vergrössern"
+          >
+            <img
+              src="content/gallery/travel/budapest/Galerie_Budapest_UBahn_2.jpg"
+              width="1350"
+              height="1800"
+              alt="U-Bahn in Budapest"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile photography-tile-square"
+            data-group="photos"
+            data-caption="Dünengras auf Ameland"
+            aria-label="Dünengras auf Ameland vergrössern"
+          >
+            <img
+              src="content/gallery/travel/ameland/Ameland_Schafe.jpg"
+              width="1500"
+              height="1200"
+              alt="Dünengras auf Ameland"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Konzert in Schwarz-Weiss"
+            aria-label="Konzert in Schwarz-Weiss vergrössern"
+          >
+            <img
+              src="content/gallery/concerts/Galerie_Konzert_Souly.jpg"
+              width="1351"
+              height="1800"
+              alt="Konzert in Schwarz-Weiss"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <button
+            class="image-zoom-button photography-tile"
+            data-group="photos"
+            data-caption="Natur am Oeschinensee"
+            aria-label="Natur am Oeschinensee vergrössern"
+          >
+            <img
+              src="content/gallery/nature/oeschinensee/Galerie_Oeschinensee_Natur_1.jpg"
+              width="2200"
+              height="1650"
+              alt="Natur am Oeschinensee"
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+        </div>
+      </section>
+
+      <!-- WIE ICH ARBEITE -->
+      <section id="values" class="section">
+        <div class="section-heading">
+          <div>
+            <h2 class="type-display">
+              Wie ich <span class="type-serif text-accent">arbeite.</span>
+            </h2>
+          </div>
+        </div>
+        <div class="process-steps">
+          <article>
+            <span class="type-mono text-accent">01</span>
+            <h3>Verstehen</h3>
+            <p>
+              Was soll entstehen, für wen ist es gedacht und was muss am Ende funktionieren?
+            </p>
+          </article>
+          <article>
+            <span class="type-mono text-accent">02</span>
+            <h3>Ausprobieren</h3>
+            <p>
+              Ich sammle Richtungen, teste Typografie, Farbe und Aufbau und verwerfe auch Ideen. Oftmals starte ich mit einem Moodboard und erstelle Skizzen.
+            </p>
+          </article>
+          <article>
+            <span class="type-mono text-accent">03</span>
+            <h3>Gestalten</h3>
+            <p>
+              Aus einzelnen Ideen entstehen Entwürfe und daraus ein einheitliches System.
+            </p>
+          </article>
+          <article>
+            <span class="type-mono text-accent">04</span>
+            <h3>Ausarbeiten</h3>
+            <p>Zum Schluss geht es um Details, Hierarchie, Reinzeichnung, eine saubere Umsetzung und am Ende zu einem fertigen Exportprodukt.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section">
+        <div class="section-heading">
+          <div>
+            <h2 class="type-display">
+              FAQ<span class="type-serif text-accent">.</span>
+            </h2>
+          </div>
+        </div>
+        <div class="faq-items">
+          <details>
+            <summary>
+              Was suche ich gerade?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Ich bin auf der Suche nach einer spannenden Stelle, bei welcher ich kreativ arbeiten kann und meine Ideen einbringen darf. 
+              Besonders interessieren mich Grafikdesign, Branding, Print, Social Media und Content Creation. 
+              Wichtig ist mir vor allem Abwechslung und die Möglichkeit, mich kreativ weiterzuentwickeln.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Was mache ich am liebsten?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Am liebsten entwickle ich Ideen und setze sie visuell um. 
+              Ich mag es, mit Farben, Schriften, Bildern und verschiedenen Gestaltungsmöglichkeiten zu experimentieren. 
+              Besonders schön finde ich Projekte, bei denen ich von der ersten Idee bis zum fertigen Ergebnis mitwirken kann.
+            </p>
+          </details>
+          <details>
+            <summary>Wie arbeite ich?<span aria-hidden="true">+</span></summary>
+            <p>
+              Ich probiere gerne verschiedene Ansätze aus und achte auch auf die kleinen Details. 
+              Wenn ich etwas noch nicht kann, finde ich gerne selbst heraus, wie es funktioniert, informiere mich und lerne dabei Neues dazu. 
+              Feedback ist mir wichtig und ich entwickle meine Arbeit damit weiter.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Bin ich auch für Freelance-Projekte offen?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Ja. Ich durfte bereits Erfahrung mit kleineren Freelance-Projekten sammeln. 
+              Von Logos über Social-Media-Templates bis zu Fotoaufnahmen. 
+              Für passende kreative Projekte bin ich offen.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- KONTAKT -->
+      <section id="contact" class="section">
+        <div>
+          <p class="type-mono">Kontakt</p>
+          <h2 class="type-display">
+            Passt mein Portfolio<br /><span class="type-serif"
+              >zu Ihrem Team?</span
+            >
+          </h2>
+          <a class="contact-email" href="mailto:carole.schmutz@sensemail.ch"
+            >carole.schmutz@sensemail.ch</a
+          >
+          <div class="contact-links type-mono">
+            <a
+              href="https://www.linkedin.com/in/carole-s-4052a5418"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn ↗</a
+            >
+            <a
+              href="https://caroleportfolio.github.io/portfolio/img/lebenslauf/Lebenslauf_CaroleSchmutz.pdf"
+              target="_blank"
+              rel="noopener"
+              >Lebenslauf ↓</a
+            >
+          </div>
+        </div>
+        <img
+          class="contact-chrome"
+          src="content/chrome_elements/chrome-star.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+    </main>
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-brand">
+        <a href="index.html"
+          >Carole Schmutz<span class="text-accent">.</span></a
+        >
+        <span>Mediamatikerin EFZ</span>
+      </div>
+      <div class="footer-links">
+        <a href="#work">Arbeiten</a>
+        <a href="mailto:carole.schmutz@sensemail.ch">E-Mail</a>
+        <a
+          href="https://www.linkedin.com/in/carole-s-4052a5418"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+      </div>
+      <div class="footer-bottom type-mono">
+        <span>© 2026 Carole Schmutz</span>
+        <div>
+          <a href="impressum.html">Impressum</a>
+          <span> / </span>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </footer>
+    <!-- BILDANSICHT -->
+    <dialog class="lightbox" aria-label="Bildansicht">
+      <button class="lightbox-close" aria-label="Bildansicht schliessen">
+        ×
+      </button>
+      <button class="lightbox-previous" aria-label="Vorheriges Bild">←</button>
+      <img alt="" />
+      <button class="lightbox-next" aria-label="Nächstes Bild">→</button>
+      <div class="lightbox-caption" aria-live="polite"></div>
+    </dialog>
+  </body>
+</html>
